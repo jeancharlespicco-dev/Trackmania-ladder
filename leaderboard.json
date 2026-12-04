@@ -1,6 +1,6 @@
 {
   "campaign_name": "Fall 2026",
-  "generated_at": "2026-12-03T01:22:25Z",
+  "generated_at": "2026-12-04T03:45:42Z",
   "players": [
     "Jicepicco",
     "Aixtom13"
@@ -258,7 +258,7 @@
       "name": "Piste 14",
       "thumbnail_url": "https://seytaek.com/img/maps/c45c9c1a-b01f-4c0c-98d5-d404fdaf07d3/4f4be499-e519-4be1-bc9c-d54e9dbbbf98.webp",
       "author_time_ms": 39023,
-      "world_record_ms": 35480,
+      "world_record_ms": 35466,
       "players": [
         {
           "name": "Jicepicco",
@@ -410,7 +410,7 @@
       "name": "Piste 22",
       "thumbnail_url": "https://seytaek.com/img/maps/c45c9c1a-b01f-4c0c-98d5-d404fdaf07d3/d658ee8d-7061-4db9-b8be-7ae226ab0aed.webp",
       "author_time_ms": 95779,
-      "world_record_ms": 67877,
+      "world_record_ms": 67855,
       "players": [
         {
           "name": "Jicepicco",
