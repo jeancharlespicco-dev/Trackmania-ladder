@@ -1,6 +1,6 @@
 {
   "campaign_name": "Winter 2027",
-  "generated_at": "2027-01-02T01:46:16Z",
+  "generated_at": "2027-01-02T09:46:44Z",
   "players": [
     "Jicepicco",
     "Aixtom13"
@@ -30,7 +30,7 @@
       "name": "Piste 02",
       "thumbnail_url": "https://seytaek.com/img/maps/0bed3992-b184-4b56-a488-ecef78ffb5ed/2e44a97f-b537-489f-be81-f62df97f477c.webp",
       "author_time_ms": 24567,
-      "world_record_ms": 23908,
+      "world_record_ms": 23898,
       "players": [
         {
           "name": "Jicepicco",
@@ -106,7 +106,7 @@
       "name": "Piste 06",
       "thumbnail_url": "https://seytaek.com/img/maps/0bed3992-b184-4b56-a488-ecef78ffb5ed/efd676af-b5e4-4dbe-8d6f-3df4884ff37f.webp",
       "author_time_ms": 24968,
-      "world_record_ms": 24341,
+      "world_record_ms": 24335,
       "players": [
         {
           "name": "Jicepicco",
@@ -125,7 +125,7 @@
       "name": "Piste 07",
       "thumbnail_url": "https://seytaek.com/img/maps/0bed3992-b184-4b56-a488-ecef78ffb5ed/e5651a87-562a-4df9-bf75-334b31beab40.webp",
       "author_time_ms": 25536,
-      "world_record_ms": 24786,
+      "world_record_ms": 24738,
       "players": [
         {
           "name": "Jicepicco",
@@ -144,7 +144,7 @@
       "name": "Piste 08",
       "thumbnail_url": "https://seytaek.com/img/maps/0bed3992-b184-4b56-a488-ecef78ffb5ed/5a83b445-671f-4ee7-803d-d40c791c5746.webp",
       "author_time_ms": 17017,
-      "world_record_ms": 12523,
+      "world_record_ms": 12515,
       "players": [
         {
           "name": "Jicepicco",
@@ -315,7 +315,7 @@
       "name": "Piste 17",
       "thumbnail_url": "https://seytaek.com/img/maps/0bed3992-b184-4b56-a488-ecef78ffb5ed/f56dc61e-c46e-40fd-95e8-b671525f640e.webp",
       "author_time_ms": 42388,
-      "world_record_ms": 41075,
+      "world_record_ms": 41054,
       "players": [
         {
           "name": "Jicepicco",
@@ -372,7 +372,7 @@
       "name": "Piste 20",
       "thumbnail_url": "https://seytaek.com/img/maps/0bed3992-b184-4b56-a488-ecef78ffb5ed/dbe233bd-b323-4f68-ab50-fe86fc17f27b.webp",
       "author_time_ms": 52725,
-      "world_record_ms": 51583,
+      "world_record_ms": 51532,
       "players": [
         {
           "name": "Jicepicco",
@@ -410,7 +410,7 @@
       "name": "Piste 22",
       "thumbnail_url": "https://seytaek.com/img/maps/0bed3992-b184-4b56-a488-ecef78ffb5ed/9bbaed04-f34c-424c-99f1-d064f98a1183.webp",
       "author_time_ms": 82000,
-      "world_record_ms": 69355,
+      "world_record_ms": 69115,
       "players": [
         {
           "name": "Jicepicco",
@@ -429,7 +429,7 @@
       "name": "Piste 23",
       "thumbnail_url": "https://seytaek.com/img/maps/0bed3992-b184-4b56-a488-ecef78ffb5ed/a632d979-f5b2-4fa2-b0d6-1adf817cc573.webp",
       "author_time_ms": 86000,
-      "world_record_ms": 74251,
+      "world_record_ms": 73915,
       "players": [
         {
           "name": "Jicepicco",
